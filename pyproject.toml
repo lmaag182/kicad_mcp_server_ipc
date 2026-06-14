@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kicad-mcp-server-ipc"
+version = "0.2.0"
+description = "MCP server for KiCad using the official IPC API"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "kicad-python>=0.5.0",
+]
+
+[project.scripts]
+kicad-mcp-ipc = "kicad_mcp_ipc.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
